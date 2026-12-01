@@ -1,1 +1,5 @@
-<Solution />
+<Solution>
+  <Project Path="AdventOfCode2026.Lib/AdventOfCode2026.Lib.csproj" Id="cbfc98d3-e9d0-483e-8c30-19c55fe1e3e7" />
+  <Project Path="AdventOfCode2026.Tests/AdventOfCode2026.Tests.csproj" Id="bf1c69a2-7f79-4aae-a424-1b0dfc059325" />
+  <Project Path="AdventOfCode2026/AdventOfCode2026.csproj" Id="4ff314ef-4958-4e98-8fee-e26151cc6a5e" />
+</Solution>
