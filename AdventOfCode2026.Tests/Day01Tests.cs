@@ -32,11 +32,11 @@ public class Day01Tests {
 
 	[Fact]
 	public void PartOne_ReturnsExpectedResult() {
-		Assert.Equal(186276, _day.PartOne(_day.ParsePartOneInput(_input)));
+		Assert.Equal(186276, _day.PartOne(_day.ParseInput(_input)));
 	}
 
 	[Fact]
 	public void PartTwo_ReturnsExpectedResult() {
-		Assert.Equal(193050, _day.PartTwo(_day.ParsePartTwoInput(_input)));
+		Assert.Equal(193050, _day.PartTwo(_day.ParseInput(_input)));
 	}
 }
